@@ -1,0 +1,11 @@
+outdir: "./enum_results"
+default_ports: "80,443,8080,8443,8000"
+burp_proxy: "127.0.0.1:8080"
+
+llm:
+  enabled: true
+  backend: "mock"  # or "gemini"
+  gemini_api_key: ""
+  model: "gemini-2.5-flash"
+  max_tokens: 512
+  temperature: 0.0
